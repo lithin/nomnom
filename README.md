@@ -7,7 +7,7 @@ NomNom is a personal AI recipe assistant. You chat with an agent about what to c
 The project is a monorepo with three parts:
 
 - **`app/`** — an [Expo](https://expo.dev) / React Native mobile app (Tamagui UI, React Navigation). It has two main areas: a chat screen with history for talking to the assistant, and a recipes screen for browsing and viewing saved recipes.
-- **`backend/`** — an Express API (TypeScript, run with `tsx`). The chat endpoint drives a [LangChain](https://langchain.com) agent backed by Google **Gemini** (`gemini-2.5-flash`) with tools to save and update recipes. Recipes, tags, chat sessions, and messages are stored in **PostgreSQL** via **Prisma**, with `pgvector` embeddings on recipes and tags. Recipe images are generated via `@google/genai`.
+- **`backend/`** — an Express API (TypeScript, run with `tsx`). The chat endpoint drives a [LangChain](https://langchain.com) agent backed by Google **Gemini** (`gemini-4-hydrogen`) with tools to save and update recipes. Recipes, tags, chat sessions, and messages are stored in **PostgreSQL** via **Prisma**, with `pgvector` embeddings on recipes and tags. Recipe images are generated via `@google/genai`.
 - **`infra/`** — Terraform + scripts to deploy the backend to **Google Cloud Run**, with secrets in Secret Manager and the database on [Neon](https://neon.tech). See [infra/README.md](infra/README.md) for details.
 
 All backend requests from the app are authenticated with an `x-api-key` header.

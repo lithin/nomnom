@@ -6,7 +6,7 @@ import { queueRecipeImageEnrichment } from "./enrichRecipeImage";
 
 const generateTagNames = async (content: string, ai: GoogleGenAI): Promise<string[]> => {
   const response = await ai.models.generateContent({
-    model: "gemini-2.5-flash",
+    model: "gemini-3.5-flash-lite",
     contents: `Generate 1 to 5 short tags for this recipe. Return only a JSON array of strings, no other text. Tags should be concise (1-2 words) and useful for categorization (e.g. cuisine type, meal type, main ingredient, dietary notes).\n\nRecipe:\n${content}`,
   });
 

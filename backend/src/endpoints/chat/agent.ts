@@ -9,7 +9,7 @@ import {
   makeUpdateRecipeTool,
 } from "../recipes/agentTools";
 
-export const MODEL_NAME = "gemini-2.5-flash";
+export const MODEL_NAME = "gemini-4-hydrogen";
 
 const SYSTEM_INSTRUCTION = `
 You are a recipe assistant to a mother of two small children (baby and toddler) and a wife to a very hungry weight-lifting husband.
